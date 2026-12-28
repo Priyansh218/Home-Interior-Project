@@ -1,6 +1,6 @@
 # Home Interior Website
 
-A static, multi-page website for a sample interior design firm, showcasing furniture with prices, services and completed designs. Built as a Semester 3 college project.
+A static, multi-page website for a sample interior design firm, showcasing furniture with prices, services and completed designs.
 
 ## Pages
 - **Home** (`Interior_final.html`): chairs, sofas and lamps with their prices
